@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEADLINE-DUO | Study Support</title>
+<style>
+:root{--bg:#09090f;--panel:#151522;--text:#f5f4ff;--muted:#aaa8bc;--purple:#c4b5fd;--green:#b7ff5a;--line:#39334f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 5%,#39266a55,transparent 28rem),var(--bg);color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif}
+.container{width:min(1080px,calc(100% - 36px));margin:auto}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;background:#09090fee;border-bottom:1px solid var(--line);z-index:5}nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--green)}.links{display:flex;gap:22px}.links a{color:var(--muted)}.links a:hover{color:var(--green)}.menu{display:none;background:var(--panel);color:white;border:1px solid var(--line);padding:9px 12px;border-radius:9px}
+.hero{padding:95px 0 80px}.tag,.kicker{color:var(--green);font-size:.8rem;font-weight:900;letter-spacing:2px}.tag{display:inline-block;border:1px solid var(--line);padding:6px 12px;border-radius:30px;color:var(--purple)}
+h1{font-size:clamp(3rem,8vw,6.4rem);line-height:1;margin:22px 0;letter-spacing:-3px}h1 span{color:var(--purple)}h2{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:8px 0 12px}.hero p,.intro,.muted{color:var(--muted)}.hero p{max-width:620px;font-size:1.1rem}.slogan{color:var(--green);font-weight:900;font-size:1.2rem;margin:22px 0}.btn{display:inline-block;padding:12px 19px;border-radius:10px;font-weight:bold;margin:7px 8px 0 0}.primary{background:var(--green);color:#10120a}.secondary{background:var(--panel);border:1px solid var(--line)}
+section{padding:65px 0}.intro{max-width:680px;margin-bottom:26px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.price-row,.about,.contact{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:21px}.mark{display:grid;place-items:center;width:40px;height:40px;border:1px solid #b7ff5a66;border-radius:10px;color:var(--green);font-weight:bold;font-size:.72rem;margin-bottom:13px}.card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.price-row{display:flex;justify-content:space-between;gap:12px;padding:13px 15px;border-radius:10px}.amount{color:var(--green);font-weight:900;white-space:nowrap}.note,.small{color:var(--muted);font-size:.84rem}.founders{grid-template-columns:repeat(2,1fr)}.role{color:var(--purple);font-size:.8rem;font-weight:bold;text-transform:uppercase;letter-spacing:1px}.name{font-size:1.4rem;font-weight:900;margin:5px 0}.about{background:linear-gradient(120deg,#a78bfa20,#b7ff5a0d);padding:30px}.about p{color:var(--muted);max-width:760px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}label{display:block;color:var(--muted);margin:12px 0 5px;font-size:.9rem}input,textarea{width:100%;padding:12px;background:#09090f;border:1px solid var(--line);border-radius:9px;color:white;font:inherit}textarea{min-height:100px}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.84rem}
+@media(max-width:740px){.menu{display:block}.links{display:none;position:absolute;top:70px;left:0;right:0;background:#0d0d16;padding:18px;flex-direction:column}.links.show{display:flex}.grid,.prices,.founders,.contact{grid-template-columns:1fr}.hero{padding:70px 0 55px}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header><nav class="container">
+<a class="brand" href="#home">DEADLINE<span>-DUO</span></a>
+<button class="menu" id="menuButton" type="button" aria-expanded="false">MENU</button>
+<div class="links" id="navLinks"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#founders">Founders</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section class="hero container" id="home">
+<div class="tag">CLASS 9 STUDY SUPPORT</div>
+<h1>DEADLINE-<span>DUO</span></h1>
+<p>Schoolwork feels easier with the right support. Get help understanding questions, organising notes and preparing your own classwork.</p>
+<div class="slogan">Stop Watching Reels. Start Paying Bills.</div>
+<a class="btn primary" href="#pricing">VIEW PRICING</a><a class="btn secondary" href="#contact">CONTACT US</a>
+</section>
+<section class="container" id="services">
+<div class="kicker">WHAT WE HELP WITH</div><h2>Study support, made simple.</h2>
+<p class="intro">Guidance for Class 9 school-assigned work. We help you understand the work so you can complete your own assignments.</p><p class="note"><strong>Important:</strong> We do not take SST (Social Studies) work.</p>
+<div class="grid">
+<article class="card"><div class="mark">Q&amp;A</div><h3>Question Guidance</h3><p>Understand very short, short and long-answer questions with clear explanations.</p></article>
+<article class="card"><div class="mark">NOTES</div><h3>Notes and Revision</h3><p>Get help with summaries, glossary words, meanings and chapter revision.</p></article>
+<article class="card"><div class="mark">DIAG</div><h3>Diagrams and Labelling</h3><p>Learn how to draw, identify and label diagrams for your subject work.</p></article>
+</div></section>
+<section class="container" id="pricing">
+<div class="kicker">CLEAR PRICES</div><h2>Pricing list</h2><p class="intro">Prices are in Indian rupees. Confirm the task and final price before starting.</p>
+<div class="prices">
+<div class="price-row"><span>Diagram</span><b class="amount">INR 3</b></div>
+<div class="price-row"><span>Labelling</span><b class="amount">INR 2</b></div>
+<div class="price-row"><span>Very Short Questions</span><b class="amount">INR 5</b></div>
+<div class="price-row"><span>Short Questions</span><b class="amount">INR 7</b></div>
+<div class="price-row"><span>Long Questions</span><b class="amount">INR 12</b></div>
+<div class="price-row"><span>Fill Ups / Chapter</span><b class="amount">INR 10</b></div>
+<div class="price-row"><span>True / False / Chapter</span><b class="amount">INR 8</b></div>
+<div class="price-row"><span>Word Meanings / Glossary / Chapter</span><b class="amount">INR 9</b></div>
+<div class="price-row"><span>Summary / Chapter</span><b class="amount">INR 20</b></div>
+</div>
+<p class="note">Using our pen: INR 3 extra.</p><p class="note"><strong>Important:</strong> We do not take SST (Social Studies) work.</p>
+</section>
+<section class="container" id="founders"><div class="kicker">THE TEAM</div><h2>Meet the duo.</h2>
+<div class="grid founders">
+<article class="card"><div class="mark">HV</div><div class="role">Co-founder</div><div class="name">Hardik Vohra</div><p class="muted">Helping make schoolwork easier to understand and organise.</p></article>
+<article class="card"><div class="mark">AS</div><div class="role">Co-founder</div><div class="name">Aarav Singh</div><p class="muted">Focused on clear explanations and dependable study support.</p></article>
+</div></section>
+<section class="container" id="about"><div class="about"><div class="kicker">ABOUT DEADLINE-DUO</div><h2>Less confusion. More confidence.</h2>
+<p>Deadline-Duo is a student-run Class 9 study-support initiative serving students at Saint Paul's Senior Secondary School, Shastri Nagar, Jodhpur. We provide guidance to help students understand their schoolwork and complete their own work.</p>
+<p class="small">Deadline-Duo is independent and is not affiliated with, sponsored by, or endorsed by the school.</p></div></section>
+<section class="container" id="contact"><div class="kicker">GET IN TOUCH</div><h2>Let's talk about your work.</h2>
+<div class="contact"><div><h3>Send an enquiry</h3><p class="muted">Fill in the details and your message will open in WhatsApp.</p></div>
+<form id="contactForm"><label for="studentName">Your name</label><input id="studentName" required placeholder="Enter your name"><label for="workDetails">What do you need help with?</label><textarea id="workDetails" required placeholder="Tell us the subject and type of work"></textarea><button class="btn primary" type="submit" style="border:0;cursor:pointer">SEND ENQUIRY</button><p class="small">Study guidance only. You remain responsible for understanding and completing your own assessed work.</p></form></div></section>
+</main>
+<footer><div class="container">DEADLINE-DUO | Class 9 Study Support</div></footer>
+<script>
+const menuButton=document.getElementById('menuButton');
+const navLinks=document.getElementById('navLinks');
+menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('show');menuButton.setAttribute('aria-expanded',String(open));});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('show')));
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('studentName').value.trim();
+ const details=document.getElementById('workDetails').value.trim();
+ const phone='919828105357';
+ const message='Hello Deadline-Duo, my name is '+name+'. I need help with: '+details;
+ window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(message),'_blank');
+});
+</script>
+</body>
+</html>
